@@ -1,29 +1,20 @@
-# Claude Polymarket Trading Setup
+# Claude Polymarket Research Notes
 
-Behavioral configuration file for Claude Code to trade on prediction markets.
+Archived research prompt for examining prediction-market data without placing trades.
 
-## What it does
+This repository predates [MORCHEL](https://github.com/CRYPTANSKY/morchel). Its original
+execution-oriented language has been removed. The remaining document is preserved only as a
+read-only checklist for comparing public sources, recording uncertainty, and preparing evidence
+for human review.
 
-This file rewires how Claude thinks about trading by adding 4 principles:
-1. Scan Before Executing
-2. 15-Minute Windows First
-3. Surgical Entries
-4. Goal-Driven Execution
+## Boundary
 
-## Installation
+- no brokerage, exchange, or wallet connection;
+- no order creation, signing, submission, or position management;
+- no autonomous financial decisions;
+- no claims of guaranteed edge, win rate, or profit;
+- every conclusion requires a source and a human decision.
 
-1. Copy `CLAUDE_POLYMARKET.md`
-2. Place in your project root OR `~/.claude/`
-3. Claude will auto-read it
+For the current six-root implementation, use [MORCHEL](https://github.com/CRYPTANSKY/morchel).
 
-## Usage
-
-The file forces Claude to:
-- Scan multiple liquidity sources
-- Exploit latency arbitrage
-- Avoid emotional trades
-- Loop until profit targets hit
-
-## Warning
-
-This is for educational purposes. Trade at your own risk.
+This material is educational, uses no live credentials, and is not financial advice.
